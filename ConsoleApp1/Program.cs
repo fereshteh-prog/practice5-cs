@@ -13,3 +13,4 @@ else if (number >= 10 && number <= 12)
 { Console.WriteLine("winter"); }
 else
 { Console.WriteLine("error"); }
+Console.BackgroundColor=ConsoleColor.Gray;
